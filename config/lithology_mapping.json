@@ -1,0 +1,43 @@
+{
+  "limestone": {
+    "label_cn": "灰岩",
+    "color": "#8e9aaf",
+    "anomaly_probability": 0.15
+  },
+  "sandstone": {
+    "label_cn": "砂岩",
+    "color": "#d4a373",
+    "anomaly_probability": 0.2
+  },
+  "mudstone": {
+    "label_cn": "泥岩",
+    "color": "#8d6e63",
+    "anomaly_probability": 0.35
+  },
+  "fractured_zone": {
+    "label_cn": "破碎带",
+    "color": "#d62828",
+    "anomaly_probability": 0.85
+  },
+  "weak_interlayer": {
+    "label_cn": "软弱夹层",
+    "color": "#f77f00",
+    "anomaly_probability": 0.75
+  },
+  "weathered_rock": {
+    "label_cn": "强风化岩",
+    "color": "#fcbf49",
+    "anomaly_probability": 0.6
+  },
+  "clay": {
+    "label_cn": "黏土",
+    "color": "#b08968",
+    "anomaly_probability": 0.5
+  },
+  "unknown": {
+    "label_cn": "未知",
+    "color": "#adb5bd",
+    "anomaly_probability": 0.45
+  }
+}
+

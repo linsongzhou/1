@@ -1,0 +1,23 @@
+{
+  "project_name": "GeoFusion3D V2.0 正演合成演示项目",
+  "description": "由确定性正演模型生成的电法原始观测、钻孔和 InSAR 先验演示数据。",
+  "coordinate_unit": "m",
+  "elevation_unit": "m",
+  "coordinate_system_note": "本地工程坐标系",
+  "working_directory": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2",
+  "software_version": "2.0.0",
+  "data_source_type": "正演合成演示数据",
+  "created_at": "2026-06-10T11:11:44",
+  "updated_at": "2026-06-10T11:11:44",
+  "files": {
+    "terrain": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\terrain.csv",
+    "electrodes": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\electrodes.csv",
+    "measurements": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\ert_measurements.csv",
+    "measurements_clean": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\ert_measurements_clean.csv",
+    "true_model": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\true_model.csv",
+    "ert_resistivity": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\ert_resistivity_from_truth.csv",
+    "boreholes": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\boreholes.csv",
+    "insar": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\insar.csv",
+    "settings": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\forward_v2\\inversion_settings.json"
+  }
+}

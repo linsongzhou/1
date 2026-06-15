@@ -1,0 +1,11 @@
+{
+  "limestone": {"label_cn": "灰岩", "low": 180.0, "median": 420.0, "high": 1200.0},
+  "sandstone": {"label_cn": "砂岩", "low": 120.0, "median": 280.0, "high": 700.0},
+  "mudstone": {"label_cn": "泥岩", "low": 35.0, "median": 90.0, "high": 260.0},
+  "fractured_zone": {"label_cn": "破碎带", "low": 15.0, "median": 55.0, "high": 180.0},
+  "weak_interlayer": {"label_cn": "软弱夹层", "low": 12.0, "median": 45.0, "high": 150.0},
+  "weathered_rock": {"label_cn": "强风化岩", "low": 45.0, "median": 130.0, "high": 360.0},
+  "clay": {"label_cn": "黏土", "low": 8.0, "median": 35.0, "high": 120.0},
+  "unknown": {"label_cn": "未知", "low": 20.0, "median": 180.0, "high": 900.0}
+}
+

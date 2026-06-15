@@ -1,0 +1,9 @@
+{
+  "terrain": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\terrain.csv",
+  "insar": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\insar.csv",
+  "ert": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\ert_resistivity.csv",
+  "boreholes": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\boreholes.csv",
+  "project": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\demo_project.json",
+  "settings": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\settings.json",
+  "notice": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\README_DEMO.txt"
+}

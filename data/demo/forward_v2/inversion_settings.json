@@ -1,0 +1,86 @@
+{
+  "mode": "cooperative_inversion",
+  "backend": "auto",
+  "mesh": {
+    "dx": 45,
+    "dy": 45,
+    "dz": 20,
+    "padding_xy": 40.0,
+    "model_depth": 180.0,
+    "max_cells": 18000,
+    "mesh_type": "tensor",
+    "refine_near_electrodes": true,
+    "refine_near_boreholes": true,
+    "refine_high_insar_gradient": false
+  },
+  "data": {
+    "relative_error": 0.05,
+    "voltage_floor": 0.0001,
+    "apparent_resistivity_floor": 1.0,
+    "quality_flags_to_use": [
+      "good",
+      "demo",
+      "forward_demo",
+      "unchecked"
+    ]
+  },
+  "optimizer": {
+    "max_iterations": 18,
+    "max_line_search_iterations": 8,
+    "max_cg_iterations": 25,
+    "cg_tolerance": 0.001,
+    "target_misfit": 1.0,
+    "beta_initial_ratio": 1.5,
+    "beta_cooling_factor": 0.8,
+    "beta_cooling_rate": 2,
+    "relative_model_change_tolerance": 0.01,
+    "step_size": 0.18
+  },
+  "cooperative": {
+    "maximum_outer_iterations": 5,
+    "minimum_iterations": 2,
+    "maximum_runtime_seconds": 180,
+    "tolerance_m": 0.015,
+    "tolerance_g": 0.02,
+    "lambda_bh": 1.2,
+    "lambda_cg": 0.35,
+    "lambda_insar": 0.55,
+    "lambda_geo": 0.45,
+    "cross_gradient_enabled": true,
+    "insar_prior_enabled": true,
+    "borehole_constraints_enabled": true
+  },
+  "latent": {
+    "w_ert": 1.15,
+    "w_bh": 1.25,
+    "w_insar": 0.8,
+    "w_spatial": 0.35,
+    "w_cg": 0.2,
+    "sigmoid_center": 0.52,
+    "sigmoid_scale": 6.0
+  },
+  "insar_prior": {
+    "velocity_field": "los_velocity_mm_year",
+    "min_coherence": 0.55,
+    "velocity_threshold": 18.0,
+    "cumulative_threshold": 45.0,
+    "gradient_threshold": 0.22,
+    "propagation_model": "exponential",
+    "characteristic_depth": 55.0,
+    "shallow_depth": 40.0,
+    "middle_depth": 100.0,
+    "shallow_decay": 35.0,
+    "middle_decay": 70.0,
+    "deep_decay": 130.0,
+    "geology_guided_factor": 0.25
+  },
+  "regularization": {
+    "base_smoothness": 1.0,
+    "borehole_boundary_reduction": 0.45,
+    "insar_activity_reduction": 0.35,
+    "insar_gradient_reduction": 0.25,
+    "low_sensitivity_boost": 0.45,
+    "boundary_boost": 0.35,
+    "residual_boost": 0.25
+  }
+}

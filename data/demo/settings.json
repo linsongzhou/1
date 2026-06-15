@@ -1,0 +1,47 @@
+{
+  "software": {
+    "name_cn": "InSAR—高密度电法—钻孔多源协同三维地质建模软件",
+    "name_en": "GeoFusion3D",
+    "version": "1.0.0"
+  },
+  "grid": {
+    "dx": 25.0,
+    "dy": 25.0,
+    "dz": 10.0,
+    "max_voxels": 45000,
+    "model_depth": 180.0,
+    "clip_to_terrain": true
+  },
+  "borehole": {
+    "hard_radius": 8.0,
+    "soft_radius": 80.0,
+    "decay": 45.0,
+    "lateral_continuity": 0.55
+  },
+  "ert": {
+    "use_log_resistivity": true,
+    "anomaly_method": "manual_threshold",
+    "low_threshold": 80.0,
+    "high_threshold": 450.0,
+    "max_influence_distance": 120.0,
+    "sensitivity_weight": 0.6,
+    "error_penalty": 0.7
+  },
+  "insar": {
+    "min_coherence": 0.55,
+    "velocity_threshold": 18.0,
+    "cumulative_threshold": 45.0,
+    "gradient_threshold": 0.22,
+    "max_depth": 140.0,
+    "depth_decay": 55.0
+  },
+  "fusion": {
+    "base_weight_borehole": 1.35,
+    "base_weight_ert": 1.0,
+    "base_weight_insar": 0.85,
+    "conflict_threshold": 0.15,
+    "uncertainty_threshold": 0.55,
+    "recommended_borehole_count": 5,
+    "min_borehole_spacing": 70.0
+  }
+}

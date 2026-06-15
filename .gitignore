@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+build/
+dist/
+*.spec
+data/exports/*
+!data/exports/.gitkeep
+data/projects/*
+!data/projects/.gitkeep
+data/demo/forward_v2_acceptance/
+*.log
+*.tmp

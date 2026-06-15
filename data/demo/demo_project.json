@@ -1,0 +1,19 @@
+{
+  "project_name": "GeoFusion3D 演示项目",
+  "description": "缓坡地形、倾斜低阻异常带、局部地表形变与钻孔约束的合成演示场景。",
+  "coordinate_unit": "m",
+  "elevation_unit": "m",
+  "coordinate_system_note": "本地工程坐标系",
+  "working_directory": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo",
+  "software_version": "1.0.0",
+  "data_source_type": "演示数据",
+  "created_at": "2026-06-10T10:03:45",
+  "updated_at": "2026-06-10T10:03:45",
+  "files": {
+    "terrain": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\terrain.csv",
+    "insar": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\insar.csv",
+    "ert": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\ert_resistivity.csv",
+    "borehole": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\boreholes.csv",
+    "settings": "F:\\huadong yuan\\ruanjianzhuzuo\\GeoFusion3D\\data\\demo\\settings.json"
+  }
+}

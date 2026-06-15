@@ -1,0 +1,4 @@
+-r requirements.txt
+simpeg>=0.23
+discretize>=0.10
+
