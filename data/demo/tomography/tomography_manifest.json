@@ -1,0 +1,13 @@
+{
+  "name": "GeoFusion3D 层析成像正演演示数据",
+  "notice": "演示项目：数据由正演模型生成，仅用于测试软件流程和算法性能，不代表真实工程结论。",
+  "files": {
+    "sources": "tomography_sources.csv",
+    "receivers": "tomography_receivers.csv",
+    "travel_times": "tomography_travel_times.csv",
+    "true_model": "tomography_true_model.csv",
+    "boreholes": "tomography_boreholes.csv",
+    "insar": "tomography_insar.csv",
+    "settings": "tomography_settings.json"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "grid": {
+    "dx": 12.0,
+    "dz": 8.0,
+    "padding_x": 20.0,
+    "padding_z": 10.0,
+    "max_cells": 4200
+  },
+  "ray": {
+    "oversampling": 3.0
+  },
+  "inversion": {
+    "max_iterations": 55,
+    "step_size": 0.9,
+    "smoothness_weight": 0.14,
+    "prior_strength": 0.28,
+    "relative_change_tolerance": 0.002,
+    "target_rmse_s": 0.0018,
+    "initial_velocity_m_s": 2200.0,
+    "velocity_min_m_s": 600.0,
+    "velocity_max_m_s": 5500.0
+  },
+  "borehole_prior": {
+    "influence_radius_m": 35.0,
+    "hard_radius_m": 4.0,
+    "soft_weight": 0.55,
+    "lithology_velocity_m_s": {
+      "破碎": 1450.0,
+      "软弱": 1350.0,
+      "含水": 1500.0,
+      "灰岩": 3200.0,
+      "完整": 3400.0
+    }
+  },
+  "insar_prior": {
+    "velocity_threshold_mm_year": 15.0,
+    "characteristic_depth_m": 60.0,
+    "smoothness_reduction": 0.35
+  }
+}

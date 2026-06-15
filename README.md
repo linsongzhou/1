@@ -93,3 +93,15 @@ pip install -r requirements-inversion.txt
 ## 后续扩展接口
 
 代码中已预留多时相 InSAR、多期电法、VTK/RES3DINV 导入、PySide6 桌面版、VTK/OBJ 导出、贝叶斯协同反演、信息增益钻孔动态布设，以及 V3.0 力学位移正演接口 `DisplacementForwardBackend`。
+
+## 层析成像法
+
+当前版本新增 `src/tomography/` 模块和 `05D_层析成像法` 页面，实现基于直射线走时的二维工程剖面层析成像原型。该功能支持震源点、接收点和走时观测表导入，构建射线路径长度矩阵，并采用带平滑、钻孔先验和 InSAR 活动性先验的 SIRT 迭代恢复速度场。
+
+演示数据可在页面中一键生成并加载，文件位于 `data/demo/tomography/`。测试命令：
+
+```bash
+python -m pytest tests/test_tomography.py -q
+```
+
+注意：层析成像结果是走时数据约束下的速度模型解释结果；InSAR 只作为活动性先验，不是地下速度直接观测；只有当钻孔数据提供 `velocity_m_s` 测井速度字段时，才会形成局部速度硬约束。
