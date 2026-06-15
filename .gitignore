@@ -2,6 +2,10 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+.pytest_tmp/
+pytest_tmp_local/
+tmp_check_dir/
+tests/_tomography_tmp/
 .streamlit/
 build/
 dist/
